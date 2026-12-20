@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sheru-ka-beta
+    runtime: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
